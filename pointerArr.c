@@ -1,16 +1,16 @@
-#include <string.h>
 #include <stdio.h>
+#include <stdlib.h>
 void print_with_array(char *arr[], int n);
 void print_with_pointer(char **p, int n);
 int main(){
-
-    char *words[] = {"Dana", "Haifa", "Karate"};
+    
     int size = 3;
+    char *words[] = {"Dana", "Haifa", "Karate"};
+    char **pp = words;
     printf("\n%d",sizeof(words));
     printf("\n%d",sizeof(pp));
     print_with_array(words, size);
     print_with_pointer(words, size);
-    char **pp = words;
     print_with_pointer(pp, size);
     // which one will compile ?
     //imagine that the user entered n
