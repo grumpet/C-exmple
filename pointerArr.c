@@ -13,6 +13,7 @@ int main(){
     char **pp = words;
     print_with_pointer(pp, size);
     // which one will compile ?
+    //imagine that the user entered n
     int n = 3;
     //1
     char **option1 = malloc(n * sizeof(char *));
